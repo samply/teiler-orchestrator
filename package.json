@@ -13,7 +13,7 @@
     "build:types": "tsc"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "@babel/eslint-parser": "^7.29.20",
     "@babel/plugin-transform-runtime": "^7.29.20",
     "@babel/preset-env": "^7.29.20",
@@ -35,7 +35,7 @@
     "serve": "^12.0.0",
     "ts-config-single-spa": "^3.0.0",
     "typescript": "^4.9.5",
-    "webpack": "^5.114.0",
+    "webpack": "^5.114.1",
     "webpack-cli": "^4.8.0",
     "webpack-config-single-spa-ts": "^4.1.4",
     "webpack-dev-server": "^4.15.2",
