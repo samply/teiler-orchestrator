@@ -35,7 +35,7 @@
     "serve": "^12.0.0",
     "ts-config-single-spa": "^3.0.0",
     "typescript": "^4.9.5",
-    "webpack": "^5.114.1",
+    "webpack": "^5.114.2",
     "webpack-cli": "^4.8.0",
     "webpack-config-single-spa-ts": "^4.1.4",
     "webpack-dev-server": "^4.15.2",
