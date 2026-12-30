@@ -2,7 +2,10 @@
   "extends": "ts-config-single-spa",
   "files": ["src/samply-root-config.ts"],
   "compilerOptions": {
-    "declarationDir": "dist"
+    "declarationDir": "dist",
+    // Do not check the type files (.d.ts) of the installed packages, only our code: TypeScript and @types/node (comes
+    // with jest) can describe the same type differently after an update (e.g. AbortSignal), which breaks the build
+    "skipLibCheck": true
   },
   "include": ["src/**/*"],
   "exclude": ["src/**/*.test*"]
